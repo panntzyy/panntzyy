@@ -1,30 +1,56 @@
-![Profile Banner](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO3MeItUZAlpqkSMdsPnmGhdlHAsakSrMijA&usqp=CAU)
+<div align="center">
 
-# Hi everyone, my name is Revann also call panntzyy
-### Seorang Scripter pemula.
+# Hi, I'm Revann (`panntzyy`)
 
-Saya adalah programmer pemulaa yang meminati bidang front end developer seperti
- HTML5, JavaScript, python dan SAMP Development.
+**Full-Stack Web & SA:MP / open.mp Developer** · Founder of [**SAMPForge**](https://sampforge.net)
 
-- 🔭 I'm currently working on [discord bot project]()
-- 🌱 I'm currently learning Node Js, Python, Pawn, C++, HTML5, CSS, JavaScript
-- 💬 Ask me about Pawn, Javascript, Python
-- 📫 How to reach me: support@panntzyy.my.id
+[![SAMPForge](https://img.shields.io/badge/SAMPForge-sampforge.net-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://sampforge.net)
+[![Instagram](https://img.shields.io/badge/Instagram-rvnmaulna31-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rvnmaulna31)
+[![Discord](https://img.shields.io/badge/Discord-1116402030332891176-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1116402030332891176)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/85357968828)
 
-## 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c++&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+</div>
 
-## 🌐 Socials:
-[![instagram](https://img.shields.io/badge/instagram-rvnmaulna31-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rvnmaulna31) [![discord](https://img.shields.io/badge/discord-1116402030332891176-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1116402030332891176) [![whatsapp](https://img.shields.io/badge/whatsapp-85357968828-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/85357968828)
+---
 
-## 📊 GitHub Stats:
-![](https://komarev.com/ghpvc/?username=panntzyy&label=Profile%20views&color=0e75b6&style=flat)
+### About Me
 
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=panntzyy)
+- Building [**SAMPForge.net**](https://sampforge.net) — SA:MP & open.mp Resource Hub, API, and Creator Ecosystem for Indonesia.
+- Focused on **Next.js / TypeScript** full-stack apps, **Discord Bots**, and **SA:MP / open.mp** gamemode & plugin development (**Pawn**, **C++**).
+- Reach me at **support@panntzyy.my.id** or via Discord.
 
-### 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=panntzyy&show_icons=true&theme=onedark)
+---
 
-### 💻 Most Used Languages:
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=panntzyy&layout=compact&theme=radical)
+### Featured Project
+
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**SAMPForge**](https://sampforge.net) | Direktori mod, gamemode, filterscript, dan plugin SA:MP & open.mp dengan REST API, auto-monetisasi kreator, dan integrasi Discord Bot. | Next.js 15, TypeScript, Prisma, PostgreSQL, Tailwind CSS |
+
+---
+
+### Tech Stack
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+---
+
+### GitHub Stats
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=panntzyy&label=Profile%20views&color=10b981&style=flat-square)
+
+<img src="https://github-readme-stats.vercel.app/api?username=panntzyy&show_icons=true&theme=onedark&hide_border=true" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=panntzyy&layout=compact&theme=onedark&hide_border=true" height="165" />
+
+</div>
