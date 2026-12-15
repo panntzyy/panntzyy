@@ -6,8 +6,7 @@
 
 [![SAMPForge](https://img.shields.io/badge/SAMPForge-sampforge.net-10B981?style=for-the-badge&logo=vercel&logoColor=white)](https://sampforge.net)
 [![Instagram](https://img.shields.io/badge/Instagram-rvnmaulna31-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rvnmaulna31)
-[![Discord](https://img.shields.io/badge/Discord-1116402030332891176-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1116402030332891176)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/85357968828)
+[![Discord](https://img.shields.io/badge/Discord-jembutirenk-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1116402030332891176)
 
 </div>
 
